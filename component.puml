@@ -1,0 +1,13 @@
+@startuml
+package "Personal Portfolio Website" {
+[index.html] as HTML
+[CSS Stylesheets] as CSS
+[main.js] as MAIN
+[translations.js] as TRANS
+[Browser Local Storage] as STORAGE
+}
+HTML --> CSS : loads styles
+HTML --> MAIN : loads JavaScript
+MAIN --> TRANS : imports translations
+MAIN --> STORAGE : saves/reads language preference
+@enduml

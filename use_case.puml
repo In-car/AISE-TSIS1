@@ -1,0 +1,26 @@
+@startuml
+left to right direction
+actor Visitor
+rectangle "Personal Portfolio Website" {
+usecase "View Home Page" as UC1
+usecase "View About Section" as UC2
+usecase "View Education" as UC3
+usecase "View Coursework" as UC4
+usecase "View Skills" as UC5
+usecase "View Interests" as UC6
+usecase "View Future Goals" as UC7
+usecase "View Contact Information" as UC8
+usecase "Change Website Language" as UC9
+usecase "Navigate Between Sections" as UC10
+}
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC5
+Visitor --> UC6
+Visitor --> UC7
+Visitor --> UC8
+Visitor --> UC9
+Visitor --> UC10
+@enduml
