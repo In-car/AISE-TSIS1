@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of a Software Engineering student at Kazakh-British Technical University (KBTU)." />
+    <meta name="theme-color" content="#171918" />
+    <title>Beyond the Code — Software Engineering Student Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav__brand" href="#home">[YOUR NAME]</a>
+
+        <button
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="visually-hidden" data-i18n="navToggleLabel">Toggle navigation menu</span>
+        </button>
+
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#education" data-i18n="navEducation">Education</a></li>
+          <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+          <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+          <li><a href="#achievements" data-i18n="navAchievements">Achievements</a></li>
+          <li><a href="#goals" data-i18n="navGoals">Future Goals</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+
+        <div class="lang-switch" role="group" aria-label="Language / Тіл / Язык">
+          <button class="lang-switch__btn" data-lang="en" aria-pressed="true" lang="en">EN</button>
+          <button class="lang-switch__btn" data-lang="kk" aria-pressed="false" lang="kk">ҚАЗ</button>
+          <button class="lang-switch__btn" data-lang="ru" aria-pressed="false" lang="ru">РУС</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ============ HOME ============ -->
+      <section class="hero" id="home">
+        <p class="hero__eyebrow" data-i18n="heroEyebrow">Software Engineering @ KBTU</p>
+        <h1 class="hero__title">
+          <span data-i18n="heroGreeting">Hello, I'm</span>
+          <span class="hero__name">[YOUR NAME]</span>
+        </h1>
+        <p class="hero__lead" data-i18n="heroLead">
+          A Software Engineering student at Kazakh-British Technical University. This website is a
+          living portfolio where I collect my coursework, projects and the skills I'm building
+          along the way.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#about" data-i18n="heroAboutBtn">About me</a>
+          <a class="btn btn--ghost" href="#projects" data-i18n="heroProjectsBtn">View projects</a>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <h2 class="section__title" id="about-title" data-i18n="aboutTitle">About Me</h2>
+        <div class="section__body">
+          <div class="card">
+            <h3 data-i18n="aboutIntroTitle">Introduction</h3>
+            <p data-i18n="aboutIntroText">
+              [YOUR INTRODUCTION] Write a short personal introduction here: who you are, where you
+              study, and what draws you to software engineering.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="aboutHobbiesTitle">Interests &amp; Hobbies</h3>
+            <p data-i18n="aboutHobbiesText">
+              [YOUR INTERESTS AND HOBBIES] List the things you enjoy outside of your studies.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="aboutDevTitle">Personal Development Goals</h3>
+            <p data-i18n="aboutDevText">
+              [YOUR PERSONAL DEVELOPMENT GOALS] Describe what you want to improve about yourself,
+              technically and personally.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDUCATION ============ -->
+      <section class="section section--alt" id="education" aria-labelledby="education-title">
+        <h2 class="section__title" id="education-title" data-i18n="educationTitle">Education</h2>
+        <div class="section__body">
+          <article class="card card--wide">
+            <h3>KBTU</h3>
+            <p class="card__subtitle" data-i18n="eduKbtuSubtitle" data-i18n-aria="eduKbtuSubtitle">
+              Kazakh-British Technical University
+            </p>
+            <p data-i18n="eduKbtuText">
+              [YOUR DEGREE AND YEARS] Studying Software Engineering at KBTU in Almaty.
+            </p>
+          </article>
+          <article class="card card--wide">
+            <h3 data-i18n="eduSchoolTitle">Previous High School</h3>
+            <p data-i18n="eduSchoolText">
+              [YOUR PREVIOUS HIGH SCHOOL] Name, city and years of study.
+            </p>
+          </article>
+          <article class="card card--wide">
+            <h3 data-i18n="eduSubjectsTitle">Completed University Subjects</h3>
+            <p data-i18n="eduSubjectsText">
+              [YOUR COMPLETED SUBJECTS] List the university courses you have completed so far.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <h2 class="section__title" id="projects-title" data-i18n="projectsTitle">Projects</h2>
+        <p class="section__intro" data-i18n="projectsIntro">
+          Coursework and personal projects. The cards below are placeholders — replace them with
+          your real work.
+        </p>
+        <div class="grid grid--projects">
+          <article class="card project-card" tabindex="0">
+            <h3 data-i18n="project1Title">[YOUR PROJECT 1]</h3>
+            <p data-i18n="project1Desc">[PROJECT DESCRIPTION] What the project does and your role.</p>
+            <p class="project-card__tech" data-i18n="project1Tech">Technologies: [TECHNOLOGIES]</p>
+            <a class="project-card__link" href="#" data-i18n="projectLink" data-i18n-aria="projectLinkAria">Link placeholder</a>
+          </article>
+          <article class="card project-card" tabindex="0">
+            <h3 data-i18n="project2Title">[YOUR PROJECT 2]</h3>
+            <p data-i18n="project2Desc">[PROJECT DESCRIPTION] What the project does and your role.</p>
+            <p class="project-card__tech" data-i18n="project2Tech">Technologies: [TECHNOLOGIES]</p>
+            <a class="project-card__link" href="#" data-i18n="projectLink" data-i18n-aria="projectLinkAria">Link placeholder</a>
+          </article>
+          <article class="card project-card" tabindex="0">
+            <h3 data-i18n="project3Title">[YOUR PROJECT 3]</h3>
+            <p data-i18n="project3Desc">[PROJECT DESCRIPTION] What the project does and your role.</p>
+            <p class="project-card__tech" data-i18n="project3Tech">Technologies: [TECHNOLOGIES]</p>
+            <a class="project-card__link" href="#" data-i18n="projectLink" data-i18n-aria="projectLinkAria">Link placeholder</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section class="section section--alt" id="skills" aria-labelledby="skills-title">
+        <h2 class="section__title" id="skills-title" data-i18n="skillsTitle">Skills &amp; Interests</h2>
+        <div class="section__body">
+          <div class="card">
+            <h3 data-i18n="skillsTechTitle">Programming Languages &amp; Technologies</h3>
+            <p data-i18n="skillsTechText">[YOUR LANGUAGES AND TECHNOLOGIES]</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="skillsInterestsTitle">Technical Interests</h3>
+            <p data-i18n="skillsInterestsText">[YOUR TECHNICAL INTERESTS]</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="skillsExtraTitle">Extracurricular Activities</h3>
+            <p data-i18n="skillsExtraText">[YOUR EXTRACURRICULAR ACTIVITIES]</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ACHIEVEMENTS ============ -->
+      <section class="section" id="achievements" aria-labelledby="achievements-title">
+        <h2 class="section__title" id="achievements-title" data-i18n="achievementsTitle">Achievements</h2>
+        <div class="section__body">
+          <div class="card card--wide">
+            <p data-i18n="achievementsText">
+              [YOUR ACHIEVEMENTS, CERTIFICATES AND ACCOMPLISHMENTS] Add olympiads, competitions,
+              certificates or scholarships here. This section is intentionally left empty — nothing
+              is invented.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FUTURE GOALS ============ -->
+      <section class="section section--alt" id="goals" aria-labelledby="goals-title">
+        <h2 class="section__title" id="goals-title" data-i18n="goalsTitle">Future Goals</h2>
+        <div class="section__body">
+          <div class="card">
+            <h3 data-i18n="goalsAcademicTitle">Academic Plans</h3>
+            <p data-i18n="goalsAcademicText">[YOUR ACADEMIC PLANS]</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="goalsCareerTitle">Career Interests</h3>
+            <p data-i18n="goalsCareerText">[YOUR CAREER INTERESTS]</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="goalsSkillsTitle">Skills I Want to Develop</h3>
+            <p data-i18n="goalsSkillsText">[SKILLS YOU WANT TO DEVELOP]</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <h2 class="section__title" id="contact-title" data-i18n="contactTitle">Contact</h2>
+        <div class="section__body">
+          <div class="card card--wide">
+            <p data-i18n="contactIntro">
+              The best way to reach me is through the links below. They are placeholders until real
+              profiles are added.
+            </p>
+            <ul class="contact-links">
+              <li><a href="#" data-i18n="contactEmail">[YOUR EMAIL]</a></li>
+              <li><a href="#" data-i18n="contactGithub">[YOUR GITHUB]</a></li>
+              <li><a href="#" data-i18n="contactLinkedin">[YOUR LINKEDIN]</a></li>
+            </ul>
+            <p class="privacy-note" data-i18n="privacyNote">
+              Privacy statement: this website does not collect personal data, uses no cookies and
+              has no analytics. Your language choice is stored only in your browser.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 [YOUR NAME] — <span data-i18n="footerBuilt">Built with plain HTML, CSS and JavaScript.</span></p>
+    </footer>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
