@@ -57,31 +57,28 @@ applyLanguage(getSavedLanguage() || DEFAULT_LANG);
 
 /* ---------- Mobile navigation ---------- */
 
-function closeMenu() {
-  navToggle.setAttribute('aria-expanded', 'false');
-  navLinks.classList.remove('is-open');
-  navToggle.closest('.site-header').classList.remove('is-open');
+const siteHeader = navToggle.closest('.site-header');
+
+function setMenuOpen(open) {
+  navToggle.setAttribute('aria-expanded', String(open));
+  navLinks.classList.toggle('is-open', open);
+  siteHeader.classList.toggle('is-open', open);
 }
 
 navToggle.addEventListener('click', () => {
-  const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
-  navToggle.setAttribute('aria-expanded', String(!isOpen));
-  navLinks.classList.toggle('is-open', !isOpen);
-  navToggle.closest('.site-header').classList.toggle('is-open', !isOpen);
+  setMenuOpen(navToggle.getAttribute('aria-expanded') !== 'true');
 });
 
-navAnchors.forEach((link) => link.addEventListener('click', closeMenu));
+navAnchors.forEach((link) => link.addEventListener('click', () => setMenuOpen(false)));
 
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && navLinks.classList.contains('is-open')) {
-    closeMenu();
+    setMenuOpen(false);
     navToggle.focus();
   }
 });
 
 /* ---------- Active section indicator ---------- */
-
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function highlightActiveLink() {
   const scrollPosition = window.scrollY + 120;
@@ -101,14 +98,20 @@ function highlightActiveLink() {
 }
 
 window.addEventListener('scroll', highlightActiveLink, { passive: true });
-window.addEventListener('resize', () => {
-  if (window.innerWidth > 1024) closeMenu();
+
+// Must match the hamburger breakpoint in style.css
+const desktopNavQuery = window.matchMedia('(min-width: 1025px)');
+desktopNavQuery.addEventListener('change', (event) => {
+  if (event.matches) setMenuOpen(false);
 });
+
 highlightActiveLink();
 
 document.getElementById('footer-year').textContent = String(new Date().getFullYear());
 
 /* ---------- Entrance animations ---------- */
+
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (prefersReducedMotion) {
   animated.forEach((el) => el.classList.add('is-visible'));

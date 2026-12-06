@@ -481,13 +481,7 @@ a:hover {
     transition-duration: 0.01ms !important;
   }
 
-  .card,
-  .section__title,
-  .hero__actions {
-    opacity: 1;
-    transform: none;
-  }
-
+  /* .js variants are the only ones that hide content; base rules no longer do */
   .js .card,
   .js .section__title,
   .js .hero__actions {
