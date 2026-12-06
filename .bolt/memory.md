@@ -33,6 +33,7 @@
   - No portrait, no fake projects, no fabricated extracurriculars/awards.
   - Coursework titles translated into KK/RU; user's exact About/Education/Interests/Goals/Exploring texts used verbatim in all three languages.
 - Full QA pass (T01–T12) and behavior-preserving refactor previously completed: single `setMenuOpen(open)` for mobile menu, media-query `change` listener for desktop auto-close, named breakpoint constant (duplicated with CSS — acceptable), reduced-motion rule deduped. Production build passes post-personalization.
+- **Content visibility fix completed:** cards, section headings, and hero actions no longer start hidden. Entrance animation uses a visible slide-in fallback; JavaScript adds `.will-animate` only after the observer is ready, and unsupported observers reveal content immediately. Removed the inline `html.js` dependency that could leave the entire page invisible after a script/observer failure. Build passes after fix.
 - Security/accessibility audit clean: no `innerHTML`/`eval`, dynamic text via `textContent`, no external calls; `aria-pressed`, `aria-current`, skip link, focus-visible, reduced-motion correct.
 
 ## Open questions & assumptions

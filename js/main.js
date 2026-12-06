@@ -113,7 +113,7 @@ document.getElementById('footer-year').textContent = String(new Date().getFullYe
 
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-if (prefersReducedMotion) {
+if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') {
   animated.forEach((el) => el.classList.add('is-visible'));
 } else {
   const observer = new IntersectionObserver(
@@ -127,5 +127,8 @@ if (prefersReducedMotion) {
     },
     { threshold: 0.15 }
   );
-  animated.forEach((el) => observer.observe(el));
+  animated.forEach((el) => {
+    el.classList.add('will-animate');
+    observer.observe(el);
+  });
 }

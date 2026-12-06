@@ -450,13 +450,13 @@ a:hover {
 
 /* ---------- Entrance animations ---------- */
 
-/* Entrance animations only run when JS is available (html.js added inline);
-   without JS the content stays fully visible. */
+/* JavaScript adds .will-animate only after the observer is ready, so content
+   remains visible if scripts fail or the observer is unavailable. */
 
-.js .card,
-.js .section__title,
-.js .hero__actions {
-  opacity: 0;
+.will-animate.card,
+.will-animate.section__title,
+.will-animate.hero__actions {
+  opacity: 1;
   transform: translateY(18px);
   transition: opacity 500ms ease, transform 500ms ease, border-color var(--transition),
     box-shadow var(--transition);
@@ -481,10 +481,9 @@ a:hover {
     transition-duration: 0.01ms !important;
   }
 
-  /* .js variants are the only ones that hide content; base rules no longer do */
-  .js .card,
-  .js .section__title,
-  .js .hero__actions {
+  .will-animate.card,
+  .will-animate.section__title,
+  .will-animate.hero__actions {
     opacity: 1;
     transform: none;
   }
