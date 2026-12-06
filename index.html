@@ -6,17 +6,15 @@
     <meta name="description" content="Portfolio of a Software Engineering student at Kazakh-British Technical University (KBTU)." />
     <meta name="theme-color" content="#171918" />
     <title>Beyond the Code — Software Engineering Student Portfolio</title>
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/style.css" />
-    <meta property="og:image" content="https://bolt.new/static/og_default.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+    <link rel="stylesheet" href="css/style.css" />
+    <script>document.documentElement.classList.add('js');</script>
   </head>
   <body>
     <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
@@ -108,7 +106,7 @@
         <div class="section__body">
           <article class="card card--wide">
             <h3>KBTU</h3>
-            <p class="card__subtitle" data-i18n="eduKbtuSubtitle" data-i18n-aria="eduKbtuSubtitle">
+            <p class="card__subtitle" data-i18n="eduKbtuSubtitle">
               Kazakh-British Technical University
             </p>
             <p data-i18n="eduKbtuText">
@@ -138,23 +136,23 @@
           your real work.
         </p>
         <div class="grid grid--projects">
-          <article class="card project-card" tabindex="0">
+          <article class="card project-card">
             <h3 data-i18n="project1Title">[YOUR PROJECT 1]</h3>
             <p data-i18n="project1Desc">[PROJECT DESCRIPTION] What the project does and your role.</p>
             <p class="project-card__tech" data-i18n="project1Tech">Technologies: [TECHNOLOGIES]</p>
-            <a class="project-card__link" href="#" data-i18n="projectLink" data-i18n-aria="projectLinkAria">Link placeholder</a>
+            <a class="project-card__link" href="#projects" data-i18n="projectLink" data-i18n-aria="projectLinkAria">Link placeholder</a>
           </article>
-          <article class="card project-card" tabindex="0">
+          <article class="card project-card">
             <h3 data-i18n="project2Title">[YOUR PROJECT 2]</h3>
             <p data-i18n="project2Desc">[PROJECT DESCRIPTION] What the project does and your role.</p>
             <p class="project-card__tech" data-i18n="project2Tech">Technologies: [TECHNOLOGIES]</p>
-            <a class="project-card__link" href="#" data-i18n="projectLink" data-i18n-aria="projectLinkAria">Link placeholder</a>
+            <a class="project-card__link" href="#projects" data-i18n="projectLink" data-i18n-aria="projectLinkAria">Link placeholder</a>
           </article>
-          <article class="card project-card" tabindex="0">
+          <article class="card project-card">
             <h3 data-i18n="project3Title">[YOUR PROJECT 3]</h3>
             <p data-i18n="project3Desc">[PROJECT DESCRIPTION] What the project does and your role.</p>
             <p class="project-card__tech" data-i18n="project3Tech">Technologies: [TECHNOLOGIES]</p>
-            <a class="project-card__link" href="#" data-i18n="projectLink" data-i18n-aria="projectLinkAria">Link placeholder</a>
+            <a class="project-card__link" href="#projects" data-i18n="projectLink" data-i18n-aria="projectLinkAria">Link placeholder</a>
           </article>
         </div>
       </section>
@@ -221,9 +219,9 @@
               profiles are added.
             </p>
             <ul class="contact-links">
-              <li><a href="#" data-i18n="contactEmail">[YOUR EMAIL]</a></li>
-              <li><a href="#" data-i18n="contactGithub">[YOUR GITHUB]</a></li>
-              <li><a href="#" data-i18n="contactLinkedin">[YOUR LINKEDIN]</a></li>
+              <li><a href="#contact" data-i18n="contactEmail">[YOUR EMAIL]</a></li>
+              <li><a href="#contact" data-i18n="contactGithub">[YOUR GITHUB]</a></li>
+              <li><a href="#contact" data-i18n="contactLinkedin">[YOUR LINKEDIN]</a></li>
             </ul>
             <p class="privacy-note" data-i18n="privacyNote">
               Privacy statement: this website does not collect personal data, uses no cookies and
@@ -235,9 +233,9 @@
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 [YOUR NAME] — <span data-i18n="footerBuilt">Built with plain HTML, CSS and JavaScript.</span></p>
+      <p>&copy; <span id="footer-year">2026</span> [YOUR NAME] — <span data-i18n="footerBuilt">Built with plain HTML, CSS and JavaScript.</span></p>
     </footer>
 
-    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="js/main.js"></script>
   </body>
 </html>

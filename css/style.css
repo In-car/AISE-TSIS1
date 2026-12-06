@@ -450,9 +450,12 @@ a:hover {
 
 /* ---------- Entrance animations ---------- */
 
-.card,
-.section__title,
-.hero__actions {
+/* Entrance animations only run when JS is available (html.js added inline);
+   without JS the content stays fully visible. */
+
+.js .card,
+.js .section__title,
+.js .hero__actions {
   opacity: 0;
   transform: translateY(18px);
   transition: opacity 500ms ease, transform 500ms ease, border-color var(--transition),
@@ -481,6 +484,13 @@ a:hover {
   .card,
   .section__title,
   .hero__actions {
+    opacity: 1;
+    transform: none;
+  }
+
+  .js .card,
+  .js .section__title,
+  .js .hero__actions {
     opacity: 1;
     transform: none;
   }

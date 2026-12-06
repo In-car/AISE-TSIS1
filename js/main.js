@@ -34,14 +34,26 @@ function applyLanguage(lang) {
     btn.setAttribute('aria-pressed', String(active));
   });
 
-  localStorage.setItem(STORAGE_KEY, lang);
+  try {
+    localStorage.setItem(STORAGE_KEY, lang);
+  } catch {
+    /* storage unavailable (private mode / blocked); language just won't persist */
+  }
+}
+
+function getSavedLanguage() {
+  try {
+    return localStorage.getItem(STORAGE_KEY);
+  } catch {
+    return null;
+  }
 }
 
 langButtons.forEach((btn) => {
   btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
 });
 
-applyLanguage(localStorage.getItem(STORAGE_KEY) || DEFAULT_LANG);
+applyLanguage(getSavedLanguage() || DEFAULT_LANG);
 
 /* ---------- Mobile navigation ---------- */
 
@@ -93,6 +105,8 @@ window.addEventListener('resize', () => {
   if (window.innerWidth > 1024) closeMenu();
 });
 highlightActiveLink();
+
+document.getElementById('footer-year').textContent = String(new Date().getFullYear());
 
 /* ---------- Entrance animations ---------- */
 
